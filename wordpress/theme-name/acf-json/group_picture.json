@@ -1,0 +1,214 @@
+{
+	"key": "group_picture_new",
+	"title": "Bricks: Picture New",
+	"fields": [
+		{
+			"key": "field_61fab1cb84ca5",
+			"label": "Show images for mobile",
+			"name": "toggle",
+			"aria-label": "",
+			"type": "true_false",
+			"instructions": "",
+			"required": 0,
+			"conditional_logic": 0,
+			"wrapper": {
+				"width": "20",
+				"class": "",
+				"id": ""
+			},
+			"message": "",
+			"default_value": 0,
+			"ui": 1,
+			"ui_on_text": "",
+			"ui_off_text": ""
+		},
+		{
+			"key": "field_61fd4a0af7e97",
+			"label": "Screens",
+			"name": "screens",
+			"aria-label": "",
+			"type": "group",
+			"instructions": "",
+			"required": 0,
+			"conditional_logic": [
+				[
+					{
+						"field": "field_61fab1cb84ca5",
+						"operator": "==",
+						"value": "1"
+					}
+				]
+			],
+			"wrapper": {
+				"width": "80",
+				"class": "",
+				"id": ""
+			},
+			"layout": "block",
+			"sub_fields": [
+				{
+					"key": "field_61fd4a34f7e98",
+					"label": "",
+					"name": "min_width",
+					"aria-label": "",
+					"type": "number",
+					"instructions": "",
+					"required": 0,
+					"conditional_logic": 0,
+					"wrapper": {
+						"width": "50",
+						"class": "",
+						"id": ""
+					},
+					"default_value": 768,
+					"placeholder": "",
+					"prepend": "min-width",
+					"append": "px",
+					"min": 320,
+					"max": "",
+					"step": 1
+				},
+				{
+					"key": "field_61fd4badf7e99",
+					"label": "",
+					"name": "max_width",
+					"aria-label": "",
+					"type": "number",
+					"instructions": "",
+					"required": 0,
+					"conditional_logic": 0,
+					"wrapper": {
+						"width": "50",
+						"class": "",
+						"id": ""
+					},
+					"default_value": 767,
+					"placeholder": "",
+					"prepend": "max-width",
+					"append": "px",
+					"min": 320,
+					"max": "",
+					"step": 1
+				}
+			]
+		},
+		{
+			"key": "field_61fab32360fae",
+			"label": "Desktop",
+			"name": "desktop",
+			"aria-label": "",
+			"type": "group",
+			"instructions": "",
+			"required": 0,
+			"conditional_logic": 0,
+			"wrapper": {
+				"width": "50",
+				"class": "",
+				"id": ""
+			},
+			"layout": "block",
+			"sub_fields": [
+				{
+					"key": "field_61fa930b1bae7",
+					"label": "Image",
+					"name": "image",
+					"aria-label": "",
+					"type": "image",
+					"instructions": "",
+					"required": 0,
+					"conditional_logic": 0,
+					"wrapper": {
+						"width": "100",
+						"class": "",
+						"id": ""
+					},
+					"return_format": "array",
+					"library": "all",
+					"min_width": "",
+					"min_height": "",
+					"min_size": "",
+					"max_width": "",
+					"max_height": "",
+					"max_size": "",
+					"mime_types": "jpg, jpeg, png, gif, svg, avif, webp",
+					"preview_size": "thumbnail"
+				}
+			]
+		},
+		{
+			"key": "field_61fab2a4e315b",
+			"label": "Mobile",
+			"name": "mobile",
+			"aria-label": "",
+			"type": "group",
+			"instructions": "",
+			"required": 0,
+			"conditional_logic": [
+				[
+					{
+						"field": "field_61fab1cb84ca5",
+						"operator": "==",
+						"value": "1"
+					}
+				]
+			],
+			"wrapper": {
+				"width": "50",
+				"class": "",
+				"id": ""
+			},
+			"layout": "block",
+			"sub_fields": [
+				{
+					"key": "field_61fab00fbd31c",
+					"label": "Image",
+					"name": "image",
+					"aria-label": "",
+					"type": "image",
+					"instructions": "",
+					"required": 0,
+					"conditional_logic": 0,
+					"wrapper": {
+						"width": "50",
+						"class": "",
+						"id": ""
+					},
+					"return_format": "array",
+					"library": "all",
+					"min_width": "",
+					"min_height": "",
+					"min_size": "",
+					"max_width": "",
+					"max_height": "",
+					"max_size": "",
+					"mime_types": "jpg, jpeg, png, gif, svg, avif, webp",
+					"preview_size": "thumbnail"
+				}
+			]
+		}
+	],
+	"location": [
+		[
+			{
+				"param": "post_type",
+				"operator": "==",
+				"value": "post"
+			},
+			{
+				"param": "post_type",
+				"operator": "!=",
+				"value": "post"
+			}
+		]
+	],
+	"menu_order": 0,
+	"position": "normal",
+	"style": "default",
+	"label_placement": "top",
+	"instruction_placement": "label",
+	"hide_on_screen": "",
+	"active": true,
+	"description": "",
+	"show_in_rest": 0,
+	"modified": 1770719346
+}

@@ -1,0 +1,23 @@
+include ../templates/global-vars
+include ../templates/global-mixins
+include ../templates/project-vars
+include ../blocks/components/header
+include ../blocks/components/footer
+
+block vars
+block project_vars
+
+doctype
+html(lang="en")
+	head
+		+head(array)
+	body(class= array.body_class)
+		.wrapper(class= array.layout_mod)
+			main.base(class= array.layout_mod)
+				block content_block
+			+footer
+
+		script(type="module" src='./js/app.js')
+		if (process.env.NODE_ENV !== 'production')
+			+dev_widget
+			+deploy_time

@@ -1,0 +1,45 @@
+@mixin st_btn {
+	display: inline-flex;
+	justify-content: center;
+	align-items: center;
+
+	text-align: center;
+	white-space: nowrap;
+	font-family: $font_1;
+
+	border-radius: 6.25rem;
+
+	cursor: pointer;
+
+	&[type='submit'] {
+		@include appearance(none);
+	}
+
+	&:hover,
+	&:focus {
+		text-decoration: none;
+	}
+}
+
+//color mixins:
+@mixin btn_style_purple {
+	font-weight: 700;
+	color: $color_text_green;
+	background-color: $color_button;
+	transition: background-color 0.3s ease;
+
+	@include st_btn;
+
+	&:hover {
+		background-color: darken($color_link_base, 10%);
+	}
+}
+
+//size mixins:
+@mixin btn_size_normal {
+	height: 2.375rem;
+	padding: 0 1.875rem;
+
+	line-height: 111%;
+	font-size: 1.125rem;
+}

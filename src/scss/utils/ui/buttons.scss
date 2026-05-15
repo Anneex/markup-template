@@ -1,0 +1,18 @@
+button {
+	cursor: pointer;
+}
+
+.swiper-button-disabled {
+	opacity: 0.5;
+	cursor: default;
+	pointer-events: none;
+}
+
+.btn_base {
+	@include st_btn;
+}
+
+.btn--purple {
+    @include btn_style_purple;
+    @include btn_size_normal;
+}

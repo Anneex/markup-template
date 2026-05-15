@@ -1,0 +1,12 @@
+script.
+	function onLenisLoaded() {
+		window.lenis = new Lenis({
+			autoRaf: true,
+			easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+			overscroll: false,
+			anchors: {
+				offset: 100,
+			},
+		});
+	}
+script(src="./static/lenis.js" async="" onload="onLenisLoaded()")

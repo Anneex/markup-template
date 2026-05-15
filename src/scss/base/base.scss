@@ -1,0 +1,97 @@
+@import 'family';
+@import 'reset';
+@import 'fonts';
+@import 'print';
+
+//------------------------------------------------------------base styles
+:root {
+	--full-screen: calc(var(--vh, 1vh) * 100);
+
+	--height-header: 10rem;
+	--height-footer: 10rem;
+	--gl-indent: 5rem;
+}
+
+* {
+	overscroll-behavior: none;
+}
+
+html {
+	--full-width: calc(100 * var(--vw, 1vw));
+	height: 100%;
+	scrollbar-gutter: stable;
+}
+
+body {
+	// scrollbar-gutter: stable;
+	position: relative;
+
+	display: flex;
+	height: 100%;
+
+	font-size: $font_size_base;
+	color: $color_text_base;
+
+	-webkit-text-size-adjust: none;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+
+	background: $body_bg;
+
+	@supports (display: grid) {
+		display: block;
+	}
+}
+
+
+.wrapper {
+	position: relative;
+
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	min-height: 100%;
+}
+
+.base {
+	width: 100%;
+	position: relative;
+	padding: var(--height-header) 0 0;
+
+	flex: 1 0 auto;
+}
+
+a {
+	text-decoration: none;
+	color: $color_link_base;
+	text-underline-offset: 0.2em;
+
+	// &[href='#'] {
+	// 	cursor: default;
+	// }
+
+	&:hover,
+	&:focus {
+		text-decoration: underline;
+	}
+}
+
+// for wp
+
+.editor-styles-wrapper .wp-block {
+	margin-bottom: 5rem;
+}
+html :where(.wp-block) {
+	max-width: 1200px;
+}
+
+.editor-styles-wrapper {
+	overflow-x: hidden;
+}
+
+img,
+picture {
+	display: block;
+}
+
+//------------------------------------------------------------base styles###

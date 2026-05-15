@@ -1,0 +1,41 @@
+-
+    drinks = [
+        { title: 'Juice Punch', percentage: 5.8, description: 'New England IPA', image: './images/drinks-slider/juice-punch.webp', manufacturer: 'Brouwerij Frontaal' },
+        { title: 'Rott. Droom', percentage: 6.4, description: 'Hazy IPA', image: './images/drinks-slider/rott-droom.webp', manufacturer: 'ROTT. Brouwers' },
+        { title: 'Beluga', percentage: 10.5, description: 'Russian Imperial Stout', image: './images/drinks-slider/beluga.webp', manufacturer: 'De Kromme Haring' },
+        { title: 'Abbey Rave', percentage: 5.8, description: 'Belgian Tripel', image: './images/drinks-slider/abbey-rave.webp', manufacturer: 'Baxbier Brewery' },
+        { title: 'Juice Punch', percentage: 5.8, description: 'New England IPA', image: './images/drinks-slider/juice-punch.webp', manufacturer: 'Brouwerij Frontaal' },
+        { title: 'Rott. Droom', percentage: 6.4, description: 'Hazy IPA', image: './images/drinks-slider/rott-droom.webp', manufacturer: 'ROTT. Brouwers' },
+        { title: 'Beluga', percentage: 10.5, description: 'Russian Imperial Stout', image: './images/drinks-slider/beluga.webp', manufacturer: 'De Kromme Haring' },
+        { title: 'Abbey Rave', percentage: 5.8, description: 'Belgian Tripel', image: './images/drinks-slider/abbey-rave.webp', manufacturer: 'Baxbier Brewery' },
+    ]
+
+section.section.drinks
+    .section_in.drinks_in
+        .drinks__header
+            .label
+                p Drinks
+            h2.drinks__title Uitgelichte dranken
+            .swiper__navigation
+                button.swiper__button_prev
+                    +icon('left_arrow')
+                button.swiper__button_next
+                    +icon('right_arrow')
+        .swiper.drinks__slider
+            .swiper-wrapper.drinks__slider_wrapper
+                each drink in drinks
+                    .swiper-slide
+                        .drink__card
+                            .drink__card_header
+                                .drink__card_title
+                                    h3= drink.title
+                                .drink__card_percentage
+                                    p.drink__percentage= `${drink.percentage}%`
+                            .drink__card_description
+                                p= drink.description
+                            .drink__card_wrap_image
+                                img.drink__card_image(src=drink.image, alt=drink.title)
+                            .drink__card_footer
+                                p= drink.manufacturer
+        .drinks__wrap_button
+            a.btn_base.btn--purple(href="/drinks") alle dranken

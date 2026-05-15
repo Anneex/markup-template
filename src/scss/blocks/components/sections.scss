@@ -1,0 +1,26 @@
+//---------------------------------------------sections
+.section {
+	position: relative;
+
+	width: 100%;
+	padding: var(--gl-vr-indent) var(--gl-hr-indent);
+	font-size: 1rem;
+
+	&.demo_mod {
+		@include flex_block(row, nowrap, center, center, center);
+
+		height: calc(100vh - (var(--height-footer) + var(--height-header)));
+
+		font-size: 4rem;
+		color: $white;
+		text-align: center;
+
+		background-color: $black;
+	}
+}
+
+.section_in {
+	max-width: $page_width;
+	width: 100%;
+	margin: 0 auto;
+}

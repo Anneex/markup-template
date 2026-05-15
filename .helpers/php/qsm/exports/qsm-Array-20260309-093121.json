@@ -1,0 +1,23 @@
+{
+	"exported_at": "2026-03-09T09:31:21+00:00",
+	"site_url": "https://.league-dev.com/",
+	"table_prefix": "wp_",
+	"source": {
+		"quiz_post_ids": [11, 4047],
+		"quiz_ids": [1, 5],
+		"include_results": false,
+		"include_audit": false
+	},
+	"rows": {},
+	"counts": {
+		"mlw_quizzes": 2,
+		"mlw_questions": 28,
+		"mlw_logic": 6,
+		"mlw_question_terms": 0,
+		"mlw_quiz_theme_settings": 0,
+		"mlw_results": 0,
+		"mlw_qm_audit_trail": 0,
+		"posts": 2,
+		"postmeta": 4
+	}
+}

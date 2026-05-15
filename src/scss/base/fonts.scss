@@ -1,0 +1,8 @@
+@include font_face('Recoleta Thin', 'Recoleta', $font_path, 100);
+@include font_face('Recoleta Light', 'Recoleta', $font_path, 300);
+@include font_face('Recoleta Regular', 'Recoleta', $font_path, 400);
+@include font_face('Recoleta Medium', 'Recoleta', $font_path, 500);
+@include font_face('Recoleta SemiBold', 'Recoleta', $font_path, 600);
+@include font_face('Recoleta Bold', 'Recoleta', $font_path, 700);
+@include font_face('Recoleta Black', 'Recoleta', $font_path, 900);
+@include font_face('league-gothic-regular', 'League Gothic', $font_path, 400);

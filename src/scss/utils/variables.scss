@@ -1,0 +1,75 @@
+//---------------------------------------------fonts
+$font_path: '../fonts/';
+$font_1: 'Recoleta', sans-serif;
+$font_2: 'League Gothic', sans-serif;
+$font_size_base: 1.5rem;
+//---------------------------------------------fonts###
+
+//---------------------------------------------colors
+$white: #fff;
+$black: #000;
+
+$green_accent: #004538;
+$creme: #FFF6E1;
+$purple: #A694E0;
+
+
+$color_text_green: $green_accent;
+$color_text_creme: $creme;
+$color_text_purple: $purple;
+$color_text_black: $black;
+
+$color_link_dark: $green_accent;
+$color_link_light: $creme;
+$color_link: #6ba6c9;
+$color_link_base: $color_link;
+
+$input_placeholder_color: #aaa;
+
+$color_button: $purple;
+
+$body_bg: $white;
+//---------------------------------------------colors###
+
+//---------------------------------------------z-index
+$z-index: (
+	popup: 101,
+	header: 100,
+	footer: 100,
+);
+//---------------------------------------------z-index###
+
+//---------------------------------------------layout
+$page_width: 137.6rem;
+
+$col_lg: 62.3rem;
+$col_md: 44.8rem;
+$col_md_2: 48rem;
+$col_sm: 27.2rem;
+
+//---------------------------------------------layout###
+
+//---------------------------------------------global values
+$gl_radius: 0;
+//---------------------------------------------global values###
+
+//---------------------------------------------media points
+// $point: 1440px;
+$point_1: 1440px;
+$point_2: 1024px;
+$point_3: 1023.5px;
+$point_4: 768px;
+$point_5: 640px;
+$point_6: 480px;
+$point_7: 375px;
+$point_8: 320px;
+//---------------------------------------------media points
+
+$color_text_base: $black;
+$input_height: 4rem;
+$input_offset: 0 1.5rem;
+$input_font_size: 1.5rem;
+$input_text_color: $black;
+$input_border_color: #ccc;
+$input_radius: 0.5rem;
+$input_border_color_active: $green_accent;
