@@ -1,0 +1,22 @@
+include ./components/card-product
+
+
+
+section.section.drinks
+    .section_in.drinks_in
+        .drinks__header
+            .label
+                p Drinks
+            h2.drinks__title Uitgelichte dranken
+            .swiper__navigation
+                button.swiper__button_prev(type="button" aria-label="Previous slide")
+                    +icon('left_arrow')
+                button.swiper__button_next(type="button" aria-label="Next slide")
+                    +icon('right_arrow')
+        .swiper.drinks__slider
+            .swiper-wrapper.drinks__slider_wrapper
+                each drink in drinks
+                    .swiper-slide
+                        +drinkCard(drink)
+        .drinks__wrap_button
+            a.btn_base.btn--purple(href="/drinks") alle dranken

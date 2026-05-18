@@ -1,7 +1,14 @@
 {
   "permissions": {
     "allow": [
-      "Bash(gh auth *)"
+      "Bash(gh auth *)",
+      "Bash(bun run *)",
+      "Bash(bun x *)",
+      "Bash(bun -e ' *)",
+      "Bash(echo \"{}\" > /Users/anatoliymudryk/Downloads/markup-template-main/.sassrc)"
+    ],
+    "additionalDirectories": [
+      "/Users/anatoliymudryk/Downloads/markup-template-main"
     ]
   }
 }

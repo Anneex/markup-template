@@ -1,0 +1,13 @@
+mixin drinkCard(drink)
+  a.drink__card
+    .drink__card_header
+      .drink__card_title
+        h3= drink.title
+      .drink__card_percentage
+        p.drink__percentage= `${drink.percentage}%`
+    .drink__card_description
+      p= drink.description
+    .drink__card_wrap_image
+      img.drink__card_image(src=drink.image, alt=drink.title)
+    .drink__card_footer
+      p= drink.manufacturer
