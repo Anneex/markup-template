@@ -1,5 +1,5 @@
 mixin drinkCard(drink)
-  a.drink__card
+  a.drink__card(href=drink.url)
     .drink__card_header
       .drink__card_title
         h3= drink.title
