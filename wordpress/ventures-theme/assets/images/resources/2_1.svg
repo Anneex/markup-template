@@ -1,0 +1,12 @@
+<svg width="448" height="44" viewBox="0 0 448 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="12" y="-100" width="312" height="222"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(50px);clip-path:url(#bgblur_0_2018_790_clip_path);height:100%;width:100%"></div></foreignObject><rect data-figma-bg-blur-radius="100" width="112" height="22" transform="matrix(-1 8.74228e-08 8.74228e-08 1 224 0)" fill="#95B3B9" fill-opacity="0.4"/>
+<foreignObject x="124" y="-100" width="312" height="222"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(50px);clip-path:url(#bgblur_1_2018_790_clip_path);height:100%;width:100%"></div></foreignObject><rect data-figma-bg-blur-radius="100" width="112" height="22" transform="matrix(-1 8.74228e-08 8.74228e-08 1 336 0)" fill="#708690" fill-opacity="0.4"/>
+<foreignObject x="236" y="-100" width="312" height="222"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(50px);clip-path:url(#bgblur_2_2018_790_clip_path);height:100%;width:100%"></div></foreignObject><rect data-figma-bg-blur-radius="100" width="112" height="22" transform="matrix(-1 8.74228e-08 8.74228e-08 1 448 0)" fill="#8BADB4" fill-opacity="0.4"/>
+<foreignObject x="236" y="-78" width="312" height="222"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(50px);clip-path:url(#bgblur_3_2018_790_clip_path);height:100%;width:100%"></div></foreignObject><rect data-figma-bg-blur-radius="100" width="112" height="22" transform="matrix(-1 8.74228e-08 8.74228e-08 1 448 22)" fill="#4A6B73" fill-opacity="0.4"/>
+<defs>
+<clipPath id="bgblur_0_2018_790_clip_path" transform="translate(-12 100)"><rect width="112" height="22" transform="matrix(-1 8.74228e-08 8.74228e-08 1 224 0)"/>
+</clipPath><clipPath id="bgblur_1_2018_790_clip_path" transform="translate(-124 100)"><rect width="112" height="22" transform="matrix(-1 8.74228e-08 8.74228e-08 1 336 0)"/>
+</clipPath><clipPath id="bgblur_2_2018_790_clip_path" transform="translate(-236 100)"><rect width="112" height="22" transform="matrix(-1 8.74228e-08 8.74228e-08 1 448 0)"/>
+</clipPath><clipPath id="bgblur_3_2018_790_clip_path" transform="translate(-236 78)"><rect width="112" height="22" transform="matrix(-1 8.74228e-08 8.74228e-08 1 448 22)"/>
+</clipPath></defs>
+</svg>

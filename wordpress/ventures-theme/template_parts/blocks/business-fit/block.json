@@ -1,0 +1,13 @@
+{
+	"apiVersion": 2,
+	"name": "acf/business-fit",
+	"title": "Business Fit",
+	"description": "",
+	"category": "sections",
+	"icon": "cover-image",
+	"keywords": ["business-fit"],
+	"acf": {
+		"mode": "edit",
+		"renderTemplate": "business-fit.php"
+	}
+}

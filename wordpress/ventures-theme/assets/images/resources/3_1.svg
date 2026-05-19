@@ -1,0 +1,16 @@
+<svg width="448" height="66" viewBox="0 0 448 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="12" y="-56" width="312" height="222"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(50px);clip-path:url(#bgblur_0_2018_792_clip_path);height:100%;width:100%"></div></foreignObject><rect data-figma-bg-blur-radius="100" x="224" y="66" width="112" height="22" transform="rotate(-180 224 66)" fill="#95B3B9" fill-opacity="0.4"/>
+<foreignObject x="124" y="-56" width="312" height="222"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(50px);clip-path:url(#bgblur_1_2018_792_clip_path);height:100%;width:100%"></div></foreignObject><rect data-figma-bg-blur-radius="100" x="336" y="66" width="112" height="22" transform="rotate(-180 336 66)" fill="#BBDFEE" fill-opacity="0.4"/>
+<foreignObject x="124" y="-78" width="312" height="222"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(50px);clip-path:url(#bgblur_2_2018_792_clip_path);height:100%;width:100%"></div></foreignObject><rect data-figma-bg-blur-radius="100" x="336" y="44" width="112" height="22" transform="rotate(-180 336 44)" fill="#A7CDD6" fill-opacity="0.4"/>
+<foreignObject x="236" y="-56" width="312" height="222"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(50px);clip-path:url(#bgblur_3_2018_792_clip_path);height:100%;width:100%"></div></foreignObject><rect data-figma-bg-blur-radius="100" x="448" y="66" width="112" height="22" transform="rotate(-180 448 66)" fill="#A7D4DF" fill-opacity="0.4"/>
+<foreignObject x="236" y="-78" width="312" height="222"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(50px);clip-path:url(#bgblur_4_2018_792_clip_path);height:100%;width:100%"></div></foreignObject><rect data-figma-bg-blur-radius="100" x="448" y="44" width="112" height="22" transform="rotate(-180 448 44)" fill="#7B979D" fill-opacity="0.4"/>
+<foreignObject x="236" y="-100" width="312" height="222"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(50px);clip-path:url(#bgblur_5_2018_792_clip_path);height:100%;width:100%"></div></foreignObject><rect data-figma-bg-blur-radius="100" x="448" y="22" width="112" height="22" transform="rotate(-180 448 22)" fill="#99D9F4" fill-opacity="0.4"/>
+<defs>
+<clipPath id="bgblur_0_2018_792_clip_path" transform="translate(-12 56)"><rect x="224" y="66" width="112" height="22" transform="rotate(-180 224 66)"/>
+</clipPath><clipPath id="bgblur_1_2018_792_clip_path" transform="translate(-124 56)"><rect x="336" y="66" width="112" height="22" transform="rotate(-180 336 66)"/>
+</clipPath><clipPath id="bgblur_2_2018_792_clip_path" transform="translate(-124 78)"><rect x="336" y="44" width="112" height="22" transform="rotate(-180 336 44)"/>
+</clipPath><clipPath id="bgblur_3_2018_792_clip_path" transform="translate(-236 56)"><rect x="448" y="66" width="112" height="22" transform="rotate(-180 448 66)"/>
+</clipPath><clipPath id="bgblur_4_2018_792_clip_path" transform="translate(-236 78)"><rect x="448" y="44" width="112" height="22" transform="rotate(-180 448 44)"/>
+</clipPath><clipPath id="bgblur_5_2018_792_clip_path" transform="translate(-236 100)"><rect x="448" y="22" width="112" height="22" transform="rotate(-180 448 22)"/>
+</clipPath></defs>
+</svg>

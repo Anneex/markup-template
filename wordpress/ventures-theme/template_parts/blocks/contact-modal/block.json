@@ -1,0 +1,13 @@
+{
+	"apiVersion": 2,
+	"name": "acf/contact-modal",
+	"title": "Contact Modal",
+	"description": "",
+	"category": "site-blocks",
+	"icon": "cover-image",
+	"keywords": ["contact-modal"],
+	"acf": {
+		"mode": "edit",
+		"renderTemplate": "contact-modal.php"
+	}
+}

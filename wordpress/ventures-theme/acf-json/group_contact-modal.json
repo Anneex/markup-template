@@ -1,0 +1,38 @@
+{
+	"key": "group_contact-modal",
+	"title": "Contact modal",
+	"fields": [
+		{
+			"key": "field_contact_modal_message",
+			"label": "Contact Modal",
+			"name": "",
+			"type": "message",
+			"message": "To set modal triggers, set the url \"#contact\" to the desired links.",
+			"new_lines": "wpautop",
+			"esc_html": 0
+		},
+		{
+			"key": "field_contact_modal_shortcode",
+			"label": "Shortcode",
+			"name": "contact_shortcode",
+			"type": "text",
+			"default_value": "[contact-form-7 id=\"22a1854\" title=\"Contact Modal\"]"
+		}
+	],
+	"location": [
+		[
+			{
+				"param": "block",
+				"operator": "==",
+				"value": "acf/contact-modal"
+			}
+		]
+	],
+	"menu_order": 0,
+	"position": "normal",
+	"style": "default",
+	"label_placement": "top",
+	"instruction_placement": "label",
+	"active": true,
+	"description": ""
+}

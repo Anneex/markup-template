@@ -1,0 +1,239 @@
+{
+	"key": "group_feature",
+	"title": "Feature Section",
+	"fields": [
+		{
+			"key": "field_feature_section_info",
+			"label": "Feature Section",
+			"name": "",
+			"aria-label": "",
+			"type": "message",
+			"instructions": "",
+			"required": 0,
+			"conditional_logic": 0,
+			"wrapper": {
+				"width": "",
+				"class": "",
+				"id": ""
+			},
+			"message": "",
+			"new_lines": "wpautop",
+			"esc_html": 0
+		},
+		{
+			"key": "field_feature_theme",
+			"label": "Dark Theme",
+			"name": "feature_theme",
+			"aria-label": "",
+			"type": "true_false",
+			"instructions": "",
+			"required": 0,
+			"conditional_logic": 0,
+			"wrapper": {
+				"width": "",
+				"class": "",
+				"id": ""
+			},
+			"message": "",
+			"default_value": 0,
+			"ui": 1,
+			"ui_on_text": "Dark",
+			"ui_off_text": "Light"
+		},
+		{
+			"key": "field_feature_sticky",
+			"label": "Sticky Section",
+			"name": "feature_sticky",
+			"aria-label": "",
+			"type": "true_false",
+			"instructions": "Enable sticky behavior for this section",
+			"required": 0,
+			"conditional_logic": 0,
+			"wrapper": {
+				"width": "",
+				"class": "",
+				"id": ""
+			},
+			"message": "",
+			"default_value": 1,
+			"ui": 1,
+			"ui_on_text": "Enabled",
+			"ui_off_text": "Disabled"
+		},
+		{
+			"key": "field_feature_heading_tab",
+			"label": "Heading",
+			"name": "",
+			"aria-label": "",
+			"type": "tab",
+			"instructions": "",
+			"required": 0,
+			"conditional_logic": false,
+			"wrapper": {
+				"width": "",
+				"class": "",
+				"id": ""
+			},
+			"placement": "top",
+			"endpoint": 0
+		},
+		{
+			"key": "field_feature_header",
+			"label": "Header",
+			"name": "feature_header",
+			"aria-label": "",
+			"type": "wysiwyg",
+			"instructions": "",
+			"required": 0,
+			"conditional_logic": 0,
+			"wrapper": {
+				"width": "",
+				"class": "",
+				"id": ""
+			},
+			"tabs": "all",
+			"toolbar": "full",
+			"media_upload": 0,
+			"delay": 0
+		},
+		{
+			"key": "field_feature_content_tab",
+			"label": "Content",
+			"name": "",
+			"aria-label": "",
+			"type": "tab",
+			"instructions": "",
+			"required": 0,
+			"conditional_logic": false,
+			"wrapper": {
+				"width": "",
+				"class": "",
+				"id": ""
+			},
+			"placement": "top",
+			"endpoint": 0
+		},
+		{
+			"key": "field_feature_image",
+			"label": "Image",
+			"name": "feature_image",
+			"aria-label": "",
+			"type": "clone",
+			"instructions": "",
+			"required": 0,
+			"conditional_logic": 0,
+			"wrapper": {
+				"width": "",
+				"class": "",
+				"id": ""
+			},
+			"clone": ["group_picture"],
+			"display": "group",
+			"layout": "block",
+			"prefix_label": 1,
+			"prefix_name": 1
+		},
+		{
+			"key": "field_feature_items",
+			"label": "Feature Items",
+			"name": "feature_items",
+			"aria-label": "",
+			"type": "repeater",
+			"instructions": "",
+			"required": 0,
+			"conditional_logic": 0,
+			"wrapper": {
+				"width": "",
+				"class": "",
+				"id": ""
+			},
+			"layout": "block",
+			"pagination": 0,
+			"min": 0,
+			"max": 0,
+			"collapsed": "field_feature_item_title",
+			"button_label": "Add Feature Item",
+			"rows_per_page": 20,
+			"sub_fields": [
+				{
+					"key": "field_feature_item_title",
+					"label": "Title",
+					"name": "feature_item_title",
+					"aria-label": "",
+					"type": "textarea",
+					"instructions": "",
+					"required": 1,
+					"conditional_logic": 0,
+					"wrapper": {
+						"width": "",
+						"class": "",
+						"id": ""
+					},
+					"maxlength": "",
+					"rows": 2,
+					"placeholder": "",
+					"new_lines": "br",
+					"parent_repeater": "field_feature_items"
+				},
+				{
+					"key": "field_feature_item_description",
+					"label": "Description",
+					"name": "feature_item_description",
+					"aria-label": "",
+					"type": "textarea",
+					"instructions": "",
+					"required": 0,
+					"conditional_logic": 0,
+					"wrapper": {
+						"width": "",
+						"class": "",
+						"id": ""
+					},
+					"maxlength": "",
+					"rows": 3,
+					"placeholder": "",
+					"new_lines": "br",
+					"parent_repeater": "field_feature_items"
+				}
+			]
+		},
+		{
+			"key": "field_feature_bottom_text",
+			"label": "Bottom Text",
+			"name": "feature_bottom_text",
+			"aria-label": "",
+			"type": "wysiwyg",
+			"instructions": "",
+			"required": 0,
+			"conditional_logic": 0,
+			"wrapper": {
+				"width": "",
+				"class": "",
+				"id": ""
+			},
+			"tabs": "all",
+			"toolbar": "full",
+			"media_upload": 0,
+			"delay": 0
+		}
+	],
+	"location": [
+		[
+			{
+				"param": "block",
+				"operator": "==",
+				"value": "acf/feature"
+			}
+		]
+	],
+	"menu_order": 0,
+	"position": "normal",
+	"style": "default",
+	"label_placement": "top",
+	"instruction_placement": "label",
+	"hide_on_screen": "",
+	"active": true,
+	"description": "",
+	"show_in_rest": 0,
+	"modified": 1755615005
+}

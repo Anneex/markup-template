@@ -1,0 +1,12 @@
+<svg width="69" height="85" viewBox="0 0 69 85" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="-100" y="-99.6172" width="270" height="212"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(50px);clip-path:url(#bgblur_0_277_10804_clip_path);height:100%;width:100%"></div></foreignObject><rect data-figma-bg-blur-radius="100" x="70" y="12.3828" width="70" height="12" transform="rotate(-180 70 12.3828)" fill="#67868D" fill-opacity="0.4"/>
+<foreignObject x="-100" y="-69.6172" width="270" height="212"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(50px);clip-path:url(#bgblur_1_277_10804_clip_path);height:100%;width:100%"></div></foreignObject><rect data-figma-bg-blur-radius="100" x="70" y="42.3828" width="70" height="12" transform="rotate(-180 70 42.3828)" fill="#A5CCD2" fill-opacity="0.4"/>
+<foreignObject x="-100" y="-57.6172" width="270" height="212"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(50px);clip-path:url(#bgblur_2_277_10804_clip_path);height:100%;width:100%"></div></foreignObject><rect data-figma-bg-blur-radius="100" x="70" y="54.3828" width="70" height="12" transform="rotate(-180 70 54.3828)" fill="#7EA2B1" fill-opacity="0.4"/>
+<foreignObject x="-100" y="-27.6172" width="270" height="212"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(50px);clip-path:url(#bgblur_3_277_10804_clip_path);height:100%;width:100%"></div></foreignObject><rect data-figma-bg-blur-radius="100" x="70" y="84.3828" width="70" height="12" transform="rotate(-180 70 84.3828)" fill="#67868D" fill-opacity="0.4"/>
+<defs>
+<clipPath id="bgblur_0_277_10804_clip_path" transform="translate(100 99.6172)"><rect x="70" y="12.3828" width="70" height="12" transform="rotate(-180 70 12.3828)"/>
+</clipPath><clipPath id="bgblur_1_277_10804_clip_path" transform="translate(100 69.6172)"><rect x="70" y="42.3828" width="70" height="12" transform="rotate(-180 70 42.3828)"/>
+</clipPath><clipPath id="bgblur_2_277_10804_clip_path" transform="translate(100 57.6172)"><rect x="70" y="54.3828" width="70" height="12" transform="rotate(-180 70 54.3828)"/>
+</clipPath><clipPath id="bgblur_3_277_10804_clip_path" transform="translate(100 27.6172)"><rect x="70" y="84.3828" width="70" height="12" transform="rotate(-180 70 84.3828)"/>
+</clipPath></defs>
+</svg>

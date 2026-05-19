@@ -1,0 +1,174 @@
+{
+	"key": "group_why_works",
+	"title": "Why Works Section",
+	"fields": [
+		{
+			"key": "field_why_works_section_info",
+			"label": "Why Works Section",
+			"name": "why_works_section_info",
+			"aria-label": "",
+			"type": "message",
+			"instructions": "",
+			"required": 0,
+			"conditional_logic": 0,
+			"wrapper": {
+				"width": "",
+				"class": "",
+				"id": ""
+			},
+			"message": "Why Works Section",
+			"new_lines": "wpautop",
+			"esc_html": 0
+		},
+		{
+			"key": "field_why_works_heading_tab",
+			"label": "Heading",
+			"name": "",
+			"aria-label": "",
+			"type": "tab",
+			"instructions": "",
+			"required": 0,
+			"conditional_logic": false,
+			"wrapper": {
+				"width": "",
+				"class": "",
+				"id": ""
+			},
+			"placement": "top",
+			"endpoint": 0
+		},
+		{
+			"key": "field_why_works_header",
+			"label": "Header",
+			"name": "why_works_header",
+			"aria-label": "",
+			"type": "wysiwyg",
+			"instructions": "",
+			"required": 0,
+			"conditional_logic": 0,
+			"wrapper": {
+				"width": "",
+				"class": "",
+				"id": ""
+			},
+			"default_value": "",
+			"tabs": "all",
+			"toolbar": "full",
+			"media_upload": 0,
+			"delay": 0
+		},
+		{
+			"key": "field_why_works_content_tab",
+			"label": "Content",
+			"name": "",
+			"aria-label": "",
+			"type": "tab",
+			"instructions": "",
+			"required": 0,
+			"conditional_logic": false,
+			"wrapper": {
+				"width": "",
+				"class": "",
+				"id": ""
+			},
+			"placement": "top",
+			"endpoint": 0
+		},
+		{
+			"key": "field_why_works_items",
+			"label": "Why Works Items",
+			"name": "why_works_items",
+			"type": "repeater",
+			"instructions": "",
+			"required": 0,
+			"conditional_logic": 0,
+			"wrapper": {
+				"width": "",
+				"class": "",
+				"id": ""
+			},
+			"collapsed": "field_why_works_item_title",
+			"min": 0,
+			"max": 0,
+			"layout": "block",
+			"button_label": "Add Why Works Item",
+			"sub_fields": [
+				{
+					"key": "field_why_works_item_title",
+					"label": "Title",
+					"name": "title",
+					"type": "text",
+					"instructions": "",
+					"required": 1,
+					"conditional_logic": 0,
+					"wrapper": {
+						"width": "",
+						"class": "",
+						"id": ""
+					}
+				},
+				{
+					"key": "field_why_works_item_image",
+					"label": "Image",
+					"name": "image",
+					"type": "clone",
+					"instructions": "",
+					"required": 0,
+					"conditional_logic": 0,
+					"wrapper": {
+						"width": "",
+						"class": "",
+						"id": ""
+					},
+					"clone": ["group_picture"],
+					"display": "group",
+					"layout": "block",
+					"prefix_label": 1,
+					"prefix_name": 1
+				},
+				{
+					"key": "field_why_works_item_text",
+					"label": "Text",
+					"name": "text",
+					"type": "wysiwyg",
+					"instructions": "",
+					"required": 1,
+					"conditional_logic": 0,
+					"wrapper": {
+						"width": "",
+						"class": "",
+						"id": ""
+					},
+					"default_value": "",
+					"tabs": "all",
+					"toolbar": "full",
+					"media_upload": 0,
+					"delay": 0
+				}
+			]
+		}
+	],
+	"location": [
+		[
+			{
+				"param": "block",
+				"operator": "==",
+				"value": "acf/why-works"
+			}
+		]
+	],
+	"menu_order": 0,
+	"position": "normal",
+	"style": "default",
+	"label_placement": "top",
+	"instruction_placement": "label",
+	"hide_on_screen": "",
+	"active": true,
+	"description": "",
+	"show_in_rest": 0,
+	"acfe_display_title": "",
+	"acfe_autosync": "",
+	"acfe_form": 0,
+	"acfe_meta": "",
+	"acfe_note": ""
+}

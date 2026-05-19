@@ -1,0 +1,13 @@
+{
+	"apiVersion": 2,
+	"name": "acf/contact-form",
+	"title": "Contact Form",
+	"description": "",
+	"category": "sections",
+	"icon": "cover-image",
+	"keywords": ["contact"],
+	"acf": {
+		"mode": "edit",
+		"renderTemplate": "contact.php"
+	}
+}

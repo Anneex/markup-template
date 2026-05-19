@@ -1,0 +1,13 @@
+{
+	"apiVersion": 2,
+	"name": "acf/how-works",
+	"title": "How Works Section",
+	"description": "",
+	"category": "sections",
+	"icon": "cover-image",
+	"keywords": ["how", "works", "how-works"],
+	"acf": {
+		"mode": "edit",
+		"renderTemplate": "how-works.php"
+	}
+}
